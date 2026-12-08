@@ -36,7 +36,8 @@ I enjoy working inside existing codebases, improving them, and sharing what I le
 
 ### ✍️ Writing
 
-- [.NET Dev Containers + Banxico API: A Practical Walkthrough](https://www.linkedin.com/pulse/net-dev-containers-banxico-api-practical-walkthrough-cruz-morales-tdggc/)
+- [.NET Dev Containers + Banxico API: A Practical Walkthrough](https://lnkd.in/p/e6Fqt-qu)
+- [Adminer + Docker: Manage your databases the fast and easy way](https://lnkd.in/p/eFM3tdWa)
 
 ### 📫 Contact
 
