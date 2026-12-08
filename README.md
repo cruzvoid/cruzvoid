@@ -1,8 +1,6 @@
 ## Hi, I'm Cruz 👋
 
-Full Stack .NET developer with 7 years of experience building and maintaining production systems — electronic invoicing (CFDI 4.0 / SAT), financial and credit platforms, and ERP integrations.
-
-I enjoy working inside existing codebases, improving them, and sharing what I learn along the way.
+Full Stack Developer with a backend focus. I've spent 7 years with .NET and Angular on invoicing, credit and ERP projects, and I like turning what I learn into practical walkthroughs, so you can set things up without the guesswork.
 
 📍 Monterrey, Mexico (GMT-6) · Open to remote
 
